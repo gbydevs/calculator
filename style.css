@@ -1,0 +1,57 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9ecef;
+  font-family: sans-serif;
+}
+
+.calculator {
+  width: 320px;
+  padding: 16px;
+  background: #222;
+  border-radius: 12px;
+}
+
+.display {
+  height: 80px;
+  margin-bottom: 16px;
+  padding: 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: #111;
+  color: #fff;
+  font-size: 2rem;
+  border-radius: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+button {
+  flex: 0 0 calc((100% - 24px) / 4);  /* 4 per row with 3 gaps of 8px */
+  height: 60px;
+  border: none;
+  border-radius: 8px;
+  background: #444;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(1.2); }
+button:active { filter: brightness(0.9); }
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+button.wide { flex-basis: calc(50% - 4px); }  /* two cells plus the gap between */
+button.op { background: #ff9f0a; }
+button.fn { background: #666; }
